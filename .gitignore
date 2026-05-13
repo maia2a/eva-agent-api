@@ -1,0 +1,24 @@
+# Ambientes Virtuais
+.venv/
+venv/
+env/
+
+# Cache e Arquivos Compilados do Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Banco de Dados Vetorial e Logs
+chroma_db/
+logs/
+
+# Testes
+.pytest_cache/
+.coverage
+
+# Arquivos de Sistema (macOS)
+.DS_Store
+
+# Variáveis de Ambiente
+.env
